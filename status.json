@@ -1,0 +1,109 @@
+{
+  "url": "https://www.habblet.city/",
+  "status": "manutencao",
+  "motivo": "Fora do ar (HTTP 403)",
+  "verificadoEm": "2026-12-12T08:17:01.723Z",
+  "voltouEm": null,
+  "historico": [
+    {
+      "hora": "2026-12-12T08:17:01.723Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-11T16:18:53.301Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-11T01:05:29.001Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-10T07:56:17.506Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-09T18:46:41.055Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-09T04:59:52.030Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-08T20:33:33.677Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-08T08:16:25.058Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-07T23:15:33.449Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-07T09:36:46.642Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-07T00:58:43.376Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-06T18:56:29.057Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-06T10:52:05.125Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-06T02:38:10.290Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-05T21:29:00.521Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-05T13:37:07.504Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-05T04:26:12.747Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-04T23:16:05.983Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-04T16:13:18.950Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    },
+    {
+      "hora": "2026-12-04T07:24:45.017Z",
+      "noAr": false,
+      "motivo": "Fora do ar (HTTP 403)"
+    }
+  ]
+}
